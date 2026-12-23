@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SerElpis | Vanessa Luque — Acompañamiento emocional online y en Córdoba</title>
+  <title>SerElpis | Vanessa Luque — Acompañamiento emocional online y en Pozoblanco (Córdoba)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -951,4 +951,463 @@
 
     .footer-links {
       display: flex;
-      flex
+      flex-wrap: wrap;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--terracotta-dark);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 900px) {
+      .notebook-spread {
+        grid-template-columns: 1fr;
+      }
+      .notebook-spread::before,
+      .ribbon {
+        display: none;
+      }
+      .nb-left {
+        border-right: none;
+        border-bottom: 1px dashed var(--border);
+      }
+      .method-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      nav ul {
+        display: none;
+        position: absolute;
+        top: 62px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--bg-paper);
+        border-bottom: 1px solid var(--border);
+        padding: 20px;
+        gap: 14px;
+      }
+      nav ul.show {
+        display: flex;
+      }
+      .menu-toggle {
+        display: inline-block;
+      }
+      .stamp, .washi-1, .washi-2 {
+        display: none;
+      }
+      .folder-card, .nb-page, .letter-card {
+        padding: 28px 22px;
+      }
+      .envelope-body {
+        padding: 0 12px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header>
+    <div class="nav-wrap">
+      <a href="#inicio" class="brand">
+        SerElpis <span>Psicología Online</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">Menú</button>
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sesiones">Sesiones</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#contacto" class="btn-nav">Contacta</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (COLLAGE ARTESANAL) -->
+  <section id="inicio" class="hero">
+    <div class="torn-paper torn-top-left"></div>
+    <div class="torn-paper torn-bottom-right"></div>
+    <div class="washi washi-1"></div>
+    <div class="washi washi-2"></div>
+    <div class="washi washi-3"></div>
+    <div class="stamp stamp-left">Espacio<br>seguro · Online</div>
+    <div class="stamp stamp-right">Acompañamiento<br>emocional</div>
+
+    <div class="hero-inner">
+      <div class="hero-kicker">Acompañamiento terapéutico y habilidades emocionales</div>
+      <h1>Terapia online<br>que se <em>adapta a ti</em>.</h1>
+      <p class="hero-sub">Cercana, práctica y basada en la evidencia.</p>
+
+      <div class="pinned-tags">
+        <a href="#sesiones" class="pin-tag" data-open-tab="emociones">Gestión de emociones</a>
+        <a href="#sesiones" class="pin-tag" data-open-tab="autocuidado">Autocuidado y autoestima</a>
+        <a href="#sesiones" class="pin-tag" data-open-tab="rumia">Rumia y pensamientos intrusivos</a>
+        <a href="#sesiones" class="pin-tag" data-open-tab="digitales">Hábitos digitales</a>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#contacto" class="btn-primary">Contacto →</a>
+        <a href="#sesiones" class="btn-secondary">Conocer más</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESIONES INDIVIDUALES (FICHERO / ARCHIVO) -->
+  <section id="sesiones" class="archive-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Sesiones individuales</span>
+        <h2>Un espacio para ti, adaptado a lo que necesites</h2>
+        <p>En cada sesión exploramos lo que necesitas con herramientas adaptadas a ti, construyendo desde donde estás hacia lo que quieres conseguir. Estos son algunos ejemplos de lo que podemos trabajar:</p>
+      </div>
+
+      <div class="folder-wrapper">
+        <div class="folder-tabs" role="tablist" aria-label="Áreas de trabajo">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="emociones">EMOCIONES</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="autocuidado">AUTOCUIDADO</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="rumia">RUMIA</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="digitales">HÁBITOS DIGITALES</button>
+        </div>
+
+        <div class="folder-card">
+          <div class="paperclip" aria-hidden="true"></div>
+
+          <div class="folder-meta">
+            <span>ARCHIVO DE CONSULTAS // Terapia online</span>
+            <span>Selecciona las pestañas para explorar cada tema</span>
+          </div>
+
+          <!-- TAB 1 -->
+          <div class="tab-panel active" id="tab-emociones" role="tabpanel">
+            <h3>Gestión de emociones</h3>
+            <p>A veces podemos sentir que las emociones nos desbordan y controlan nuestras vidas, como si fuéramos un barco a la deriva a merced de las olas. Trabajaremos para identificar cómo y por qué te están afectando esas emociones, y buscaremos nuevas formas de responder a ellas para que no paralicen tu vida.</p>
+            <p><strong>En sesión:</strong> Identificamos qué está pasando y desarrollamos repertorios de respuesta más flexibles y funcionales.</p>
+            <div class="folder-footer">
+              <span class="tag-motto">«sentir sin que te paralice»</span>
+              <a href="#contacto" class="btn-secondary">Consultar disponibilidad →</a>
+            </div>
+          </div>
+
+          <!-- TAB 2 -->
+          <div class="tab-panel" id="tab-autocuidado" role="tabpanel">
+            <h3>Autocuidado y autoestima</h3>
+            <p>Si llevas mucho tiempo viviendo en base a lo que el resto del mundo espera de ti, es posible que te cueste reconocer tus propias necesidades o elegir el tipo de vida que quieres llevar. Trabajaremos para descubrir el tipo de persona que quieres ser y para encontrar un equilibrio entre tus necesidades y las de los demás.</p>
+            <p><strong>En sesión:</strong> Exploramos quién quieres ser para que tus decisiones partan de ti, y no sólo de lo que se espera de ti.</p>
+            <div class="folder-footer">
+              <span class="tag-motto">«construir una relación más amable contigo»</span>
+              <a href="#contacto" class="btn-secondary">Consultar disponibilidad →</a>
+            </div>
+          </div>
+
+          <!-- TAB 3 -->
+          <div class="tab-panel" id="tab-rumia" role="tabpanel">
+            <h3>Reducción de la rumia y pensamientos intrusivos</h3>
+            <p>Cuando la mente entra en bucle dando vueltas una y otra vez a lo mismo, es fácil quedarse atrapada en el análisis y desconectada del presente. En estas sesiones exploramos qué función cumple esa rumia y entrenamos formas distintas de relacionarte con tus pensamientos.</p>
+            <p><strong>En sesión:</strong> Entrenamos herramientas prácticas para salir del piloto automático mental y recuperar espacio para actuar hacia lo que te importa.</p>
+            <div class="folder-footer">
+              <span class="tag-motto">«salir del bucle, volver al presente»</span>
+              <a href="#contacto" class="btn-secondary">Consultar disponibilidad →</a>
+            </div>
+          </div>
+
+          <!-- TAB 4 -->
+          <div class="tab-panel" id="tab-digitales" role="tabpanel">
+            <h3>Uso problemático de tecnología (redes sociales, videojuegos...)</h3>
+            <p>A veces las pantallas, las redes sociales o los videojuegos pasan de ser un espacio de disfrute o descanso a convertirse en una vía automática para escapar del malestar o llenar vacíos.</p>
+            <p><strong>En sesión:</strong> Analizamos qué lugar ocupa la tecnología en tu día a día y diseñamos ajustes concretos en tu entorno y tus hábitos para recuperar una relación consciente con ella.</p>
+            <div class="folder-footer">
+              <span class="tag-motto">«usar la pantalla, no desaparecer en ella»</span>
+              <a href="#contacto" class="btn-secondary">Consultar disponibilidad →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ & METODOLOGÍA (CUADERNO ABIERTO) -->
+  <section id="sobre-mi" class="notebook-section">
+    <div class="container">
+      <div class="notebook-spread">
+        <div class="ribbon" aria-hidden="true"></div>
+
+        <!-- PÁGINA IZQUIERDA -->
+        <div class="nb-page nb-left">
+          <div class="profile-box">
+            <!-- Sustituye src por la URL real de tu foto en GitHub -->
+            <img src="https://vluqmoy-ship-it.github.io/pruebas/tu-foto.jpg" alt="Vanessa Luque Terapeuta" class="profile-photo" onerror="this.style.display='none'">
+            <div class="profile-title">
+              <h3>Vanessa Luque</h3>
+              <span>Terapeuta · SerElpis</span>
+            </div>
+          </div>
+
+          <h2>Un enfoque riguroso, una mirada humana</h2>
+          <p>He trabajado y hecho múltiples voluntariados durante años con personas en situaciones muy variadas: salud mental, adicciones, personas mayores, infancia... Todas estas experiencias me han ayudado a comprender que cada persona es distinta y aunque dos personas parezcan tener una problemática similar, pueden requerir procesos muy diferentes.</p>
+          <p>Por eso mi trabajo consiste en identificar qué hay detrás del malestar de cada persona y construir con ella una intervención que tenga sentido para su vida. No trabajo con protocolos rígidos, sino con estrategias y herramientas con respaldo científico para adaptar cada sesión a la persona que tengo delante.</p>
+
+          <h3 class="sub-title">Tengo formación en</h3>
+          <ul class="training-list">
+            <li>Terapias contextuales y de tercera generación</li>
+            <li>Terapia de Aceptación y Compromiso</li>
+            <li>Psicoterapia Analítico Funcional</li>
+            <li>Educación social</li>
+            <li>Educación emocional</li>
+            <li>Análisis de conducta</li>
+          </ul>
+        </div>
+
+        <!-- PÁGINA DERECHA -->
+        <div class="nb-page">
+          <span class="section-label">Sobre mí</span>
+          <h3 class="sub-title" style="margin-top:0;">Fuera de la consulta…</h3>
+          <p>Sé que dar el primer paso puede costar, y más con alguien a quien no conoces de nada, así que para que sepas un poquito más sobre mí: soy una persona con mucha curiosidad y muchas aficiones. Me gusta leer, ver series, pasear por la naturaleza, los animales (tengo una gatita y una perrita), los juegos de mesa y los videojuegos, mirar las estrellas y planetas con mi telescopio y aprender cosas nuevas, especialmente para poder comprender y ayudar a otras personas.</p>
+          <p>Y sobre el tipo de persona que intento ser, mi norte lo marcan la amabilidad y la humildad (aunque por supuestísimo no soy perfecta y a veces meto la pata y voy en la dirección contraria, hasta que mi brújula me recuerda cuál era el norte). Pienso que la vida es eso: decidir hacia dónde quieres moverte y qué tipo de persona te gustaría ser en ese viaje, y cuando la vida te pone obstáculos o te pierdes, usar esa brújula para volver a tu camino.</p>
+
+          <div class="sticky-note">
+            <h4 class="note-heading">Claves de mi metodología</h4>
+            <div class="method-grid">
+              <div class="method-item">
+                <div class="num">01</div>
+                <h5>Rigor sin rigidez</h5>
+                <p>El trabajo emocional tiene base científica. Uso modelos con evidencia, pero los adapto a ti, no al revés.</p>
+              </div>
+              <div class="method-item">
+                <div class="num">02</div>
+                <h5>Sin juicio, con dirección</h5>
+                <p>No hay emociones incorrectas. Hay formas de relacionarse con ellas que abren posibilidades y formas que las cierran.</p>
+              </div>
+              <div class="method-item">
+                <div class="num">03</div>
+                <h5>Tú en el centro</h5>
+                <p>Las sesiones no siguen un guion fijo. Se construyen a partir de lo que traes, de lo que necesitas y de hacia dónde quieres ir.</p>
+              </div>
+              <div class="method-item">
+                <div class="num">04</div>
+                <h5>Online, a tu ritmo</h5>
+                <p>Sesiones individuales por videollamada. Sin desplazamientos ni barreras geográficas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Preguntas frecuentes</span>
+        <h2>Lo que necesitas saber antes de empezar</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo saber si es para mí?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>SerElpis es un espacio de acompañamiento y entrenamiento en habilidades emocionales desde un enfoque contextual basado en evidencia. Es un lugar donde puedes aprender herramientas concretas para relacionarte de manera diferente con tus emociones, pensamientos y creencias para actuar de una forma más consciente en lugar de reactiva o en piloto automático.</p>
+              <p style="margin-top:10px;">Puede ser para ti si: experimentas dificultad para regular tus emociones; sientes que tu vida no refleja lo que de verdad importa para ti; la rumia o ciertos patrones mentales te limitan; o simplemente quieres aprender a estar contigo misma de una forma más compasiva y efectiva. Lo que importa es que reconozcas que algo en tu relación con tus emociones o tu dirección en la vida necesita cambiar y que estés dispuesta a trabajarlo desde una perspectiva diferente.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cuántas sesiones necesito?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>No hay un número fijo. Depende completamente de ti, de lo que trabajes y de lo que necesites. Hay quienes después de 3-4 sesiones sienten que han adquirido las herramientas que buscaban. Otros prefieren un seguimiento más continuo. En la primera sesión valoramos juntas qué te trae, y de ahí hablamos sobre qué ritmo tiene sentido. El proceso no sigue un protocolo preestablecido; se construye a partir de lo que tú necesitas en cada momento.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cómo funcionan las sesiones?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Las sesiones duran aproximadamente 50-55 minutos y se realizan por videollamada. No hay un guion fijo. En la primera sesión exploraremos tu situación y empezamos a trabajar. Las sesiones siguientes se construyen a partir de lo que traes, lo que te pasa o lo que practicas entre sesiones y hacia dónde quieres ir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Qué pasa si me siento perdida durante una sesión o algo no me encaja?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Si te surge cualquier duda o desacuerdo me lo puedes decir abiertamente sin ningún problema. La sesión es tuya y si algo no resuena contigo lo podemos hablar para explorarlo o ajustar lo que necesites. No hay protocolos rígidos que cumplir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Esto es confidencial?
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Sí, completamente. Todo lo que compartes conmigo está protegido conforme a la normativa RGPD y no comparto tus datos personales con nadie. La confianza y la privacidad son fundamentales para que el trabajo funcione.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO (CARTA / SOBRE) -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <div class="envelope-container">
+        <div class="envelope-flap" aria-hidden="true"></div>
+        <div class="envelope-body">
+          <div class="letter-card">
+            <span class="section-label" style="text-align:center;">Contacto</span>
+            <h2>Da el primer paso</h2>
+            <p class="intro">No hace falta saber con exactitud qué te pasa ni tener las palabras exactas. Puedes llegar con dudas, con cansancio o con ganas de hacer algo diferente. Eso ya es suficiente para empezar.</p>
+
+            <div class="contact-meta">
+              <a href="mailto:contacto@serelpis.com">contacto@serelpis.com</a>
+              <span>· Sesiones online</span>
+              <span>· Respondo en menos de 48h</span>
+            </div>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" />
+              </div>
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required placeholder="tu@correo.com" />
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Tu mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntame brevemente en qué te puedo ayudar..."></textarea>
+              </div>
+              <p class="privacy-note">Tus datos no se comparten con nadie. Te escribiré para contestar tus dudas o agendar una sesión.</p>
+              <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Pedir más información →</button>
+            </form>
+
+            <div class="form-success" id="formSuccess">
+              <h3>Mensaje enviado</h3>
+              <p style="margin-bottom:18px;">Gracias por contactar, te responderé en breve :)</p>
+              <button type="button" class="btn-secondary" id="resetFormBtn">Volver al formulario</button>
+            </div>
+          </div>
+
+          <div class="wax-seal" aria-hidden="true">S</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="mono"><strong>SerElpis</strong> · 2026</div>
+      <ul class="footer-links">
+        <li><a href="#sesiones">Sesiones</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#faq">Preguntas frecuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#">Aviso legal</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Menú móvil
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('show');
+    });
+
+    // Pestañas del fichero
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+
+    function activateTab(tabId) {
+      tabBtns.forEach(btn => {
+        const isActive = btn.dataset.tab === tabId;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', isActive);
+      });
+      tabPanels.forEach(panel => {
+        panel.classList.toggle('active', panel.id === `tab-${tabId}`);
+      });
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+    });
+
+    // Etiquetas del hero que abren directamente su pestaña
+    document.querySelectorAll('[data-open-tab]').forEach(link => {
+      link.addEventListener('click', () => activateTab(link.dataset.openTab));
+    });
+
+    // Acordeón FAQ
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = button.parentElement;
+        const answer = item.querySelector('.faq-answer');
+        const isOpen = item.classList.contains('open');
+
+        document.querySelectorAll('.faq-item').forEach(other => {
+          other.classList.remove('open');
+          other.querySelector('.faq-answer').style.maxHeight = null;
+        });
+
+        if (!isOpen) {
+          item.classList.add('open');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+    // Envío simulado de formulario (puedes conectar aquí tu Formspree / endpoint actual)
+    const contactForm = document.getElementById('contactForm');
+    const formSuccess = document.getElementById('formSuccess');
+    const resetFormBtn = document.getElementById('resetFormBtn');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      contactForm.style.display = 'none';
+      formSuccess.style.display = 'block';
+    });
+
+    resetFormBtn.addEventListener('click', () => {
+      contactForm.reset();
+      formSuccess.style.display = 'none';
+      contactForm.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
